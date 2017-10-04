@@ -4,7 +4,7 @@ Side note: soon they'll offer the ability to filter this data by additional dime
 
 | Property | Type     | Description                                                                                               |
 |:--------:|----------|-----------------------------------------------------------------------------------------------------------|
-| Lane     | LaneType | Identifies the lane used.                                                                                 |
+| Lane     | <a href="https://github.com/vreddi/DotaScraper/wiki/LaneType">LaneType</a> | Identifies the lane used.                                                                                 |
 | Presence | Float    | Percentage of matches where the hero has been played on the represented lane compared to all its matches. |
 | WinRate  | Float    | Percentage of wins of a hero played in the represented lane.                                              |
 | KdaRatio | Float    | Kills, death and assist ratio of a particular hero in the represented lane. (Kills + Assists)/Deaths      |
