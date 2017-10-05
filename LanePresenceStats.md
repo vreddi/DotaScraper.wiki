@@ -1,4 +1,4 @@
-# LanePresenceStats
+
 It's based on TrueSight data for matches <a target="_blank" href="https://dotabuff.com">Dotabuff</a> has parsed, and they've made sure that it samples a broad spectrum of matches with adequate volume to be statistically significant with a very small margin of error. Higher skill brackets are slightly over-represented.
 Side note: soon they'll offer the ability to filter this data by additional dimensions like skill bracket, region, etc.
 
