@@ -1,4 +1,3 @@
-# LaneType
 A Lane is one of three paths connecting the two Ancients. Lane creeps will push along these lanes after spawning.
 `LaneType` is an enum.
 
