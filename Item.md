@@ -15,7 +15,7 @@ Items are in-game equipment that provide heroes with bonus attributes and specia
 | Stats          | Stat[]               | List of stats that the item provides to the hero. eg Health, Mana Regen, Damage etc.                           | Available   |
 | Cost           | Int                  | The total cost associated with the item.                                                                       | Available   |
 | Image          | String               | The source image link of the item.                                                                             | Unavailable |
-| Shops          | ItemShopAvailability | Data object indicating the shops where the item is available for purchase in game.                             | Available   |
+| Shops          | <a href="https://github.com/vreddi/DotaScraper/wiki/ItemShopAvailability">ItemShopAvailability</a> | Data object indicating the shops where the item is available for purchase in game.                             | Available   |
 | Aliases        | String[]      | List of short hand names used for the item.                                                                    | Unavailable |
 | BuildFrom      | String[]      | List of item localized names from which the item could be built into.                                          | Available   |
 | BuildInto      | String[]      | List of item localized names into which the item could be built into.                                          | Available   |
